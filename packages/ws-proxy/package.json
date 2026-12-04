@@ -24,7 +24,7 @@
     "jsonwebtoken": "^9.0.0",
     "pino": "^8.15.0",
     "pino-pretty": "^10.2.0",
-    "ws": "^8.13.0",
+    "ws": "^8.23.0",
     "zod": "^3.22.0"
   },
   "devDependencies": {
